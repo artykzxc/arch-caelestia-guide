@@ -1,0 +1,86 @@
+
+# ==========================================
+# ARCH LINUX × CAELESTIA GUIDE
+# ==========================================
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.history/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+*.token
+id_rsa*
+id_ed25519*
+
+# Personal system data
+private/
+personal/
+machine-id
+shadow
+*.history
+
+# Hardware diagnostics and logs
+logs/
+diagnostics/
+*.log
+*.dump
+
+# Backups
+backup/
+backups/
+*.bak
+*.backup
+*.old
+
+# Archives and installation images
+*.iso
+*.img
+*.zip
+*.tar
+*.tar.gz
+*.tar.zst
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+.cache/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Desktop caches
+.thumbnails/
+.DS_Store
+Thumbs.db
+
+# Local configuration overrides
+*.local
+*.local.json
+*.local.conf
+*.local.lua
+
+# ==========================================
+# END
+# ==========================================
