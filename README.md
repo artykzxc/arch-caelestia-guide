@@ -252,10 +252,14 @@ SSH-ключи, токены, серийные номера и личные да
 - [Quickshell](https://quickshell.org/)
 - [PipeWire](https://pipewire.org/)
 
+
 ## License
 
-Лицензия проекта будет определена до первого
-стабильного релиза.
+This project is licensed under the [MIT License](LICENSE).
+
+Third-party software and configurations remain subject
+to their respective licenses.
+
 
 ---
 
